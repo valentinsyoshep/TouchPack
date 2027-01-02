@@ -10,4 +10,4 @@ Author: YoshepGaming
 - LobFile upload, join or pre-join pack sending
 - Migration helper for Oraxen items and MythicHud images
 
-Full guide: [WIKI.md](WIKI.md)
+Full guide: [(WIKI)](https://github.com/valentinsyoshep/TouchPack/wiki)
