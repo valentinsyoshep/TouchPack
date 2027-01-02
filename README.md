@@ -1,6 +1,6 @@
 # TouchPack
 
-Custom items, custom blocks and a custom HUD in one plugin and one resource pack, for Purpur/Paper 1.21.11.
+Custom items, custom blocks and a custom HUD in one plugin and one resource pack, for Purpur/Paper 1.21.4 and newer.
 
 Author: YoshepGaming
 
